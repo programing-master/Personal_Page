@@ -1,4 +1,30 @@
 export const allProjects = [
+  
+  {
+    id: 223,
+    title: "Agora",
+    description:
+      "Fue desarrollada por un gran equipo, con un stack tecnológico basado en NestJS. En mi rol como desarrollador backend, trabajé en la estructura de subdominios y en el balanceo de carga, piezas clave para mantener la velocidad y el rendimiento de la aplicación.",
+
+    longDescription:
+      "Fue desarrollada por un gran equipo, con un stack tecnológico basado en NestJS. En mi rol como desarrollador backend, trabajé en la estructura de subdominios y en el balanceo de carga, piezas clave para mantener la velocidad y el rendimiento de la aplicación.",
+
+    tags: ["Nest.js","PostgreSQL","React.js","Tailwind"],
+    images: [
+      "/assets/agora/Captura de pantalla (279).png",
+      "/assets/agora/Captura de pantalla (280).png",
+      "/assets/agora/Captura de pantalla (281).png",
+            "/assets/agora/Captura de pantalla (282).png",
+
+    ],
+    rol: "Backend",
+    link: "https://agora-oficial.com",
+    github: null,
+    isOpenSource: false,
+    company: "Agora",
+    closeSourceInfo: "Sistema de Gestión de Punto de Venta (POS)",
+    build: "Desarrollado para comercialización",
+  },
   {
     id: 1,
     title: "Generador de licencias",
